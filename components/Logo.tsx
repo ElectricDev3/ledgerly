@@ -8,7 +8,7 @@ export function Logo() {
       </div>
       <div className="leading-tight">
         <p className="text-sm font-semibold tracking-tight text-slate-900">Ledgerly</p>
-        <p className="text-xs text-slate-400">Gastos para freelancers</p>
+        <p className="text-xs text-slate-400">Tus gastos, solo tuyos</p>
       </div>
     </div>
   );

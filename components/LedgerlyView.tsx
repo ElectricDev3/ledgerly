@@ -85,7 +85,10 @@ export function LedgerlyView() {
       <div className="mb-6 flex items-start justify-between gap-3">
         <div>
           <h1 className="text-xl font-semibold tracking-tight text-slate-900">Gastos</h1>
-          <p className="text-sm text-slate-500">Registra, filtra y exporta tus gastos como freelancer.</p>
+          <p className="text-sm text-slate-500">
+            Tus gastos personales de freelancer: sin cuenta de negocio, sin equipo, sin nada que
+            configurar.
+          </p>
         </div>
         <div className="flex shrink-0 gap-2">
           <Button variant="secondary" onClick={handleExport} disabled={filtered.length === 0}>

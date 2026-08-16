@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ledgerly — Gastos para freelancers",
+  title: "Ledgerly — Tus gastos personales de freelancer",
   description:
-    "Registra, categoriza, filtra y exporta tus gastos de freelancer, con desglose por categoría, todo en tu navegador.",
+    "Registra, categoriza, filtra y exporta tus propios gastos de freelancer, con desglose por categoría, todo en tu navegador. Sin cuenta de negocio, sin equipo, sin sincronización con nada más.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
